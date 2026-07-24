@@ -1,162 +1,189 @@
 {
-  "name": "ruiduobao-geo-skills",
-  "owner": {
-    "name": "ruiduobao",
-    "email": "ruiduobao@github.com"
-  },
-  "plugins": [
-    {
-      "name": "china-admin-divisions",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/china-admin-divisions"
-      },
-      "description": "Download Chinese administrative-division vector data (province/city/county/town/village) from map.ruiduobao.com API. Supports GeoJSON/Shapefile/KML/GeoPackage/SVG/PNG.",
-      "version": "0.1.5"
-    },
-    {
-      "name": "dem-terrain-analysis",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/dem-terrain-analysis"
-      },
-      "description": "DEM Terrain Analysis - Generate slope, aspect, hillshade, contour, curvature, flow direction, accumulation from DEM data",
-      "version": "0.1.1"
-    },
-    {
-      "name": "download-dem-skill",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/download-dem-skill"
-      },
-      "description": "Select, discover, download, resume, tile, mosaic, crop, and validate DEM data from Microsoft Planetary Computer",
-      "version": "1.0.0"
-    },
-    {
-      "name": "era5-download",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/era5-download"
-      },
-      "description": "Download ERA5 single-level reanalysis data from Microsoft Planetary Computer. Temperature, precipitation, wind, pressure.",
-      "version": "0.1.2"
-    },
-    {
-      "name": "geotiff-info",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/geotiff-info"
-      },
-      "description": "Zero-dependency Python tool for reading GeoTIFF file metadata. CRS, resolution, bands, corner coordinates.",
-      "version": "0.1.2"
-    },
-    {
-      "name": "gpm-download",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/gpm-download"
-      },
-      "description": "Download GPM IMERG precipitation data from NASA GES DISC. 0.1 degree resolution global estimates.",
-      "version": "0.1.2"
-    },
-    {
-      "name": "landcover-download",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/landcover-download"
-      },
-      "description": "Download global land cover data (ESA WorldCover 10m, FROM-GLC 30m, GlobeLand30 30m) with regional subsetting.",
-      "version": "0.1.2"
-    },
-    {
-      "name": "landsat-download",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/landsat-download"
-      },
-      "description": "STAC-based Landsat 8/9 Collection 2 Level 2 downloader. Cloud-cover filter, band selection, visual progress.",
-      "version": "0.1.2"
-    },
-    {
-      "name": "modis-product-search",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/modis-product-search"
-      },
-      "description": "Comprehensive local query tool for 46 NASA MODIS satellite products across 13 categories.",
-      "version": "1.0.0"
-    },
-    {
-      "name": "rs-index-calc",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/rs-index-calc"
-      },
-      "description": "Calculate 10 spectral indices (NDVI, NDBI, NDWI, EVI, SAVI, MNDWI, AWEI, NBR, BSI, UI) from GeoTIFF.",
-      "version": "0.1.2"
-    },
-    {
-      "name": "rs-metadata-crawler",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/rs-metadata-crawler"
-      },
-      "description": "Crawl satellite imagery metadata from Copernicus, USGS EarthExplorer, and Microsoft Planetary Computer.",
-      "version": "0.1.1"
-    },
-    {
-      "name": "satellite-search",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/satellite-search"
-      },
-      "description": "Offline-first satellite parameter query. Integrates ESA eoPortal, WMO OSCAR, CelesTrak SATCAT, SatNOGS DB.",
-      "version": "0.4.2"
-    },
-    {
-      "name": "sentinel1-download",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/sentinel1-download"
-      },
-      "description": "STAC-based Sentinel-1 SAR (C-band) downloader. Polarization filter, orbit direction filter.",
-      "version": "0.1.1"
-    },
-    {
-      "name": "stac-search",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/stac-search"
-      },
-      "description": "STAC Universal Search Tool for searching geospatial data across any STAC endpoint.",
-      "version": "0.1.1"
-    },
-    {
-      "name": "vector-convert",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/vector-convert"
-      },
-      "description": "Convert between vector GIS formats (Shapefile, GeoJSON, KML, GPX, GeoPackage, CSV). Zero dependencies.",
-      "version": "0.1.2"
-    },
-    {
-      "name": "viirs-nightlights-download",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/viirs-nightlights-download"
-      },
-      "description": "Download VIIRS nighttime light composite data (EOG/NOAA VNL). Annual and monthly composites.",
-      "version": "0.1.2"
-    },
-    {
-      "name": "world-boundry-download",
-      "source": {
-        "source": "github",
-        "repo": "ruiduobao/world-boundry-download"
-      },
-      "description": "Download global administrative boundary vector data for any country. geoBoundaries/GADM/Natural Earth.",
-      "version": "0.1.2"
-    }
-  ]
+    "name":  "ruiduobao-geo-skills",
+    "owner":  {
+                  "name":  "ruiduobao",
+                  "email":  "ruiduobao@github.com"
+              },
+    "plugins":  [
+                    {
+                        "name":  "china-admin-divisions",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/china-admin-divisions"
+                                   },
+                        "description":  "Download Chinese administrative-division vector data (province/city/county/town/village) from map.ruiduobao.com API. Supports GeoJSON/Shapefile/KML/GeoPackage/SVG/PNG.",
+                        "version":  "0.1.5"
+                    },
+                    {
+                        "name":  "dem-terrain-analysis",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/dem-terrain-analysis"
+                                   },
+                        "description":  "DEM Terrain Analysis - Generate slope, aspect, hillshade, contour, curvature, flow direction, accumulation from DEM data",
+                        "version":  "0.1.1"
+                    },
+                    {
+                        "name":  "download-dem-skill",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/download-dem-skill"
+                                   },
+                        "description":  "Select, discover, download, resume, tile, mosaic, crop, and validate DEM data from Microsoft Planetary Computer",
+                        "version":  "1.0.0"
+                    },
+                    {
+                        "name":  "era5-download",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/era5-download"
+                                   },
+                        "description":  "Download ERA5 single-level reanalysis data from Microsoft Planetary Computer. Temperature, precipitation, wind, pressure.",
+                        "version":  "0.1.2"
+                    },
+                    {
+                        "name":  "geotiff-info",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/geotiff-info"
+                                   },
+                        "description":  "Zero-dependency Python tool for reading GeoTIFF file metadata. CRS, resolution, bands, corner coordinates.",
+                        "version":  "0.1.2"
+                    },
+                    {
+                        "name":  "gpm-download",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/gpm-download"
+                                   },
+                        "description":  "Download GPM IMERG precipitation data from NASA GES DISC. 0.1 degree resolution global estimates.",
+                        "version":  "0.1.2"
+                    },
+                    {
+                        "name":  "landcover-download",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/landcover-download"
+                                   },
+                        "description":  "Download global land cover data (ESA WorldCover 10m, FROM-GLC 30m, GlobeLand30 30m) with regional subsetting.",
+                        "version":  "0.1.2"
+                    },
+                    {
+                        "name":  "landsat-download",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/landsat-download"
+                                   },
+                        "description":  "STAC-based Landsat 8/9 Collection 2 Level 2 downloader. Cloud-cover filter, band selection, visual progress.",
+                        "version":  "0.1.2"
+                    },
+                    {
+                        "name":  "modis-product-search",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/modis-product-search"
+                                   },
+                        "description":  "Comprehensive local query tool for 46 NASA MODIS satellite products across 13 categories.",
+                        "version":  "1.0.0"
+                    },
+                    {
+                        "name":  "rs-index-calc",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/rs-index-calc"
+                                   },
+                        "description":  "Calculate 10 spectral indices (NDVI, NDBI, NDWI, EVI, SAVI, MNDWI, AWEI, NBR, BSI, UI) from GeoTIFF.",
+                        "version":  "0.1.2"
+                    },
+                    {
+                        "name":  "rs-metadata-crawler",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/rs-metadata-crawler"
+                                   },
+                        "description":  "Crawl satellite imagery metadata from Copernicus, USGS EarthExplorer, and Microsoft Planetary Computer.",
+                        "version":  "0.1.1"
+                    },
+                    {
+                        "name":  "satellite-search",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/satellite-search"
+                                   },
+                        "description":  "Offline-first satellite parameter query. Integrates ESA eoPortal, WMO OSCAR, CelesTrak SATCAT, SatNOGS DB.",
+                        "version":  "0.4.2"
+                    },
+                    {
+                        "name":  "sentinel1-download",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/sentinel1-download"
+                                   },
+                        "description":  "STAC-based Sentinel-1 SAR (C-band) downloader. Polarization filter, orbit direction filter.",
+                        "version":  "0.1.1"
+                    },
+                    {
+                        "name":  "stac-search",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/stac-search"
+                                   },
+                        "description":  "STAC Universal Search Tool for searching geospatial data across any STAC endpoint.",
+                        "version":  "0.1.1"
+                    },
+                    {
+                        "name":  "vector-convert",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/vector-convert"
+                                   },
+                        "description":  "Convert between vector GIS formats (Shapefile, GeoJSON, KML, GPX, GeoPackage, CSV). Zero dependencies.",
+                        "version":  "0.1.2"
+                    },
+                    {
+                        "name":  "viirs-nightlights-download",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/viirs-nightlights-download"
+                                   },
+                        "description":  "Download VIIRS nighttime light composite data (EOG/NOAA VNL). Annual and monthly composites.",
+                        "version":  "0.1.2"
+                    },
+                    {
+                        "name":  "world-boundry-download",
+                        "source":  {
+                                       "source":  "github",
+                                       "repo":  "ruiduobao/world-boundry-download"
+                                   },
+                        "description":  "Download global administrative boundary vector data for any country. geoBoundaries/GADM/Natural Earth.",
+                        "version":  "0.1.2"
+                    },
+                    {
+                        "description":  "Search, filter, compare, recommend, and explain Google Earth Engine public datasets using a bundled bilingual official catalog",
+                        "name":  "gee-dataset-intelligence-skill",
+                        "source":  {
+                                       "repo":  "ruiduobao/gee-dataset-intelligence-skill",
+                                       "source":  "github"
+                                   },
+                        "version":  "1.0.4"
+                    },
+                    {
+                        "description":  "Download Sentinel satellite imagery (Sentinel-1/2/5P) via STAC API with cloud cover filtering and batch download support",
+                        "name":  "sentinel-downloader-skill",
+                        "source":  {
+                                       "repo":  "ruiduobao/sentinel-downloader-skill",
+                                       "source":  "github"
+                                   },
+                        "version":  "1.1.3"
+                    },
+                    {
+                        "description":  "Convert between WGS-84 / GCJ-02 / BD-09 coordinate systems (China). Pure Python, no third-party deps.",
+                        "name":  "china-coord-transform",
+                        "source":  {
+                                       "repo":  "ruiduobao/china-coord-transform",
+                                       "source":  "github"
+                                   },
+                        "version":  "1.1.3"
+                    }
+                ]
 }
